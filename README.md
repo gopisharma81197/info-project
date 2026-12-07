@@ -1,7 +1,7 @@
 ![Build](https://github.com/alexmanrique/spring-boot-application-example/actions/workflows/maven.yml/badge.svg?branch=master)
 ![Coverage](https://github.com/alexmanrique/spring-boot-application-example/blob/badges/.github/badges/jacoco.svg)
 
-# Spring boot application example
+# Spring boot application example - running
 
 The project is based on a small web service which uses the following technologies:
 
